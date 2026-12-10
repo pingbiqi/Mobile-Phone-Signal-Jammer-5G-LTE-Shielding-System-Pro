@@ -60,4 +60,4 @@ $$SINR = \frac{P_{signal}}{P_{noise} + P_{interference}}$$
 ---
 ### 📅 自动维护日志 (Daily Tech Support Update)
 
-最后技术支持更新：2026-12-09 22:33:10 (UTC+8)
+最后技术支持更新：2026-12-11 00:38:50 (UTC+8)
